@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gera o OSWork Quick (na prática) em PT, EN e ES a partir de conteudo/<lang>.json.
 
-Formato INEMA v2: camada de aprendizagem (assets/learn.*), manifesto em toda página,
+Formato ARCKHÉ v2: camada de aprendizagem (assets/learn.*), manifesto em toda página,
 anti-FOUC, ids estáveis. Cada idioma é renderizado do seu próprio JSON; comandos,
 nomes de arquivo e ids sêo idênticos nos três.
 """
@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from figures import diagram,figure
 E=html.escape
-BASE='https://inematds.github.io/oswork-quick/'
+BASE='https://linnoff88-dev.github.io/arckhe-/'
 LANGS={'pt':('pt-BR','Português'),'en':('en','English'),'es':('es','Español')}
 COLORS=['#34d399','#60a5fa','#c084fc','#fbbf24'];LIGHT=['#047857','#1d4ed8','#7e22ce','#92400e']
 TIMES=[25,20,20,10]
@@ -20,14 +20,14 @@ EXAMPLES={'en':[('projetos','projects'),('meu-site','my-site'),('SeuNome','YourN
 def localize_cmd(cmd,lang):
  for a,b in EXAMPLES.get(lang,[]):cmd=cmd.replace(a,b)
  return cmd
-ANTI="""(function(){try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--leading',p.leading)}catch(e){document.documentElement.classList.add('dark')}})();"""
+ANTI="""(function(){try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--leading',p.leading)}catch(e){document.documentElement.classList.add('dark')}})();"""
 
-FICHA='https://www.inema.club/cursos/280-oswork-quick-do-terminal-a-sua-pagina-no-ar/'
-GUIA_IA='https://www.inema.club/aprender-inteligencia-artificial/'
-BACKLINK={l:f'<!-- inema-backlink:v1 --><p style="margin:.75rem 0 0;opacity:.85"><a href="{FICHA}">{a}</a> · <a href="{GUIA_IA}">{b}</a> · <a href="https://www.inema.club/cursos/">{c}</a></p><!-- /inema-backlink:v1 -->' for l,(a,b,c) in {
- 'pt':('Ficha completa deste curso no INEMA.CLUB','Guia: como aprender inteligência artificial','Todos os cursos'),
- 'en':('Full course page on INEMA.CLUB','Guide: how to learn artificial intelligence','All courses'),
- 'es':('Ficha completa de este curso en INEMA.CLUB','Guía: cómo aprender inteligencia artificial','Todos los cursos')}.items()}
+FICHA='https://www.ARCKHÉ AI/cursos/280-oswork-quick-do-terminal-a-sua-pagina-no-ar/'
+GUIA_IA='https://www.ARCKHÉ AI/aprender-inteligencia-artificial/'
+BACKLINK={l:f'<!-- ARCKHÉ-backlink:v1 --><p style="margin:.75rem 0 0;opacity:.85"><a href="{FICHA}">{a}</a> · <a href="{GUIA_IA}">{b}</a> · <a href="https://www.ARCKHÉ AI/cursos/">{c}</a></p><!-- /ARCKHÉ-backlink:v1 -->' for l,(a,b,c) in {
+ 'pt':('Ficha completa deste curso no ARCKHÉ AI','Guia: como aprender inteligência artificial','Todos os cursos'),
+ 'en':('Full course page on ARCKHÉ AI','Guide: how to learn artificial intelligence','All courses'),
+ 'es':('Ficha completa de este curso en ARCKHÉ AI','Guía: cómo aprender inteligencia artificial','Todos los cursos')}.items()}
 def course_id(lang):return 'oswork-quick' if lang=='pt' else 'oswork-quick-'+lang
 def outdir(lang):return ROOT if lang=='pt' else ROOT/lang
 
@@ -42,7 +42,7 @@ def build(lang):
  manifest_base={'course':course_id(lang),'tracks':[{'n':str(t+1),'title':tr[0],'modules':[{'id':m['id'],'title':m['title'],'topics':len(m['topics']),'href':m['href']}]} for t,(tr,m) in enumerate(zip(TR,MODS))]}
  OUT=outdir(lang)
 
- def meter(scope):return f'<div class="meter" data-inema-meter="{scope}" role="progressbar" aria-label="{U["progress"]}" aria-valuemin="0" aria-valuemax="100"><span class="inema-meter-pct" data-inema-meter-pct>0%</span><span class="inema-meter-count" data-inema-meter-frac>0 {U["of"]} 0</span></div>'
+ def meter(scope):return f'<div class="meter" data-ARCKHÉ-meter="{scope}" role="progressbar" aria-label="{U["progress"]}" aria-valuemin="0" aria-valuemax="100"><span class="ARCKHÉ-meter-pct" data-ARCKHÉ-meter-pct>0%</span><span class="ARCKHÉ-meter-count" data-ARCKHÉ-meter-frac>0 {U["of"]} 0</span></div>'
 
  def page(title,body,rel,track=1):
   dest=OUT/rel;root=os.path.relpath(OUT,dest.parent).replace(os.sep,'/');root='' if root=='.' else root+'/'
@@ -56,16 +56,16 @@ def build(lang):
    langs+=f'<a href="{href}" hreflang="{locale}" lang="{locale}"'+(' aria-current="page"' if code==lang else '')+f'>{label}</a>'
   alt=''.join(f'<link rel="alternate" hreflang="{locale}" href="{BASE}{"" if code=="pt" else code+"/"}{rel}">' for code,(locale,_) in LANGS.items())
   canon=BASE+('' if lang=='pt' else lang+'/')+rel
-  themes=''.join(f'<button type="button" data-inema-set-theme="{v}">{l}</button>' for v,l in zip(['inema-dark','claro','sepia','foco','contraste'],U['themes']))
+  themes=''.join(f'<button type="button" data-ARCKHÉ-set-theme="{v}">{l}</button>' for v,l in zip(['ARCKHÉ-dark','claro','sepia','foco','contraste'],U['themes']))
   out=f'''<!doctype html><html lang="{C['lang']}" class="dark"><head><meta charset="utf-8"><script>{ANTI}</script>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="inema-course" content="{course_id(lang)}"><title>{E(title)} · OSWork Quick</title><meta name="description" content="{E(C['home']['lead'])}"><meta property="og:title" content="OSWork Quick — {E(C['home']['title_b'])}"><meta property="og:image" content="{BASE}capa/capa.png">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ARCKHÉ-course" content="{course_id(lang)}"><title>{E(title)} · OSWork Quick</title><meta name="description" content="{E(C['home']['lead'])}"><meta property="og:title" content="OSWork Quick — {E(C['home']['title_b'])}"><meta property="og:image" content="{BASE}capa/capa.png">
 <link rel="canonical" href="{canon}">{alt}<link rel="alternate" hreflang="x-default" href="{BASE}{rel}">
-<script type="application/json" data-inema-manifest>{json.dumps(manifest,ensure_ascii=False)}</script>
+<script type="application/json" data-ARCKHÉ-manifest>{json.dumps(manifest,ensure_ascii=False)}</script>
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{root}assets/site.css"><link rel="stylesheet" href="{root}assets/learn.css">
 <style>:root{{--track:{COLORS[track-1]}}}html:not(.dark){{--track:{LIGHT[track-1]}}}pre code{{white-space:pre-wrap}}.see{{border-left:3px solid var(--track);padding:6px 0 6px 14px;margin:12px 0}}.cmdbox{{margin:14px 0}}.hero>*{{min-width:0}}pre{{overflow-wrap:anywhere}}</style></head><body>
 <a class="skip" href="#conteudo">{U['skip']}</a>
-<nav class="topnav" aria-label="{U['nav']}"><div class="wrap"><div class="nav-main"><a class="brand" href="{root}index.html">OSWork Quick<span aria-hidden="true">_</span></a><span aria-hidden="true">/</span><a class="text-sky-400" href="https://inema.club">INEMA.CLUB</a><span aria-hidden="true">-</span><a class="text-amber-700 dark:text-slate-300" href="https://inema.pro">PRO</a><span class="spacer"></span><button data-inema-journey-open>{U['journey']}</button><button data-inema-appearance-toggle="#aparencia" aria-expanded="false">{U['appearance']}</button><button onclick="toggleTheme()" aria-label="{U['theme_label']}">{U['theme']}</button></div><div class="nav-tracks">{nav}<a href="{root}materiais/index.html">{U['cheat']}</a></div><div class="language-nav" data-os-languages>{langs}</div>
-<div id="aparencia" class="appearance" data-inema-appearance hidden><div class="row">{themes}</div><div class="row"><span>{U['size']}</span><button data-inema-set-fontscale="100">100%</button><button data-inema-set-fontscale="112">112%</button><button data-inema-set-fontscale="125">125%</button><button data-inema-set-font="inter">{U['sans']}</button><button data-inema-set-font="leitura">{U['serif']}</button><button data-inema-set-linewidth="60">{U['narrow']}</button><button data-inema-set-linewidth="75">{U['wide']}</button><button data-inema-set-leading="1.7">{U['leading']}</button></div></div></div></nav>
+<nav class="topnav" aria-label="{U['nav']}"><div class="wrap"><div class="nav-main"><a class="brand" href="{root}index.html">OSWork Quick<span aria-hidden="true">_</span></a><span aria-hidden="true">/</span><a class="text-sky-400" href="https://ARCKHÉ AI">ARCKHÉ AI</a><span aria-hidden="true">-</span><a class="text-amber-700 dark:text-slate-300" href="https://ARCKHÉ.pro">PRO</a><span class="spacer"></span><button data-ARCKHÉ-journey-open>{U['journey']}</button><button data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false">{U['appearance']}</button><button onclick="toggleTheme()" aria-label="{U['theme_label']}">{U['theme']}</button></div><div class="nav-tracks">{nav}<a href="{root}materiais/index.html">{U['cheat']}</a></div><div class="language-nav" data-os-languages>{langs}</div>
+<div id="aparencia" class="appearance" data-ARCKHÉ-appearance hidden><div class="row">{themes}</div><div class="row"><span>{U['size']}</span><button data-ARCKHÉ-set-fontscale="100">100%</button><button data-ARCKHÉ-set-fontscale="112">112%</button><button data-ARCKHÉ-set-fontscale="125">125%</button><button data-ARCKHÉ-set-font="inter">{U['sans']}</button><button data-ARCKHÉ-set-font="leitura">{U['serif']}</button><button data-ARCKHÉ-set-linewidth="60">{U['narrow']}</button><button data-ARCKHÉ-set-linewidth="75">{U['wide']}</button><button data-ARCKHÉ-set-leading="1.7">{U['leading']}</button></div></div></div></nav>
 <main id="conteudo" class="wrap">{body}</main><footer><div class="wrap">{U['footer']}<br><a href="{root}FONTES.md">{U['sources']}</a>{BACKLINK[lang]}</div></footer>
 <dialog id="module-dialog" aria-labelledby="modal-title"><div class="actions"><strong id="modal-title">{U['modal_title']}</strong><button onclick="document.getElementById('module-dialog').close()">{U['close']}</button></div><iframe title="{U['modal_iframe']}"></iframe></dialog>
 <script src="{root}assets/learn.js"></script><script src="{root}assets/site.js"></script></body></html>'''
@@ -85,7 +85,7 @@ def build(lang):
   body=f'<header class="hero"><div><p class="kicker">{U["track"].upper()} 0{t} / OSWORK QUICK</p><h1>{E(tr[0])}</h1><p>{E(tr[1])}</p>{meter("trilha:"+str(t))}</div><figure class="hero-panel">{diagram([x["title"] for x in m["topics"]][:6],COLORS[t-1])}<figcaption class="help-note">{E(U["track_hero_caption"])}</figcaption></figure></header>'
   body+=f'<div class="stats"><div><strong>1</strong><span>{U["module"].lower()}</span></div><div><strong>{len(m["topics"])}</strong><span>{U["steps_word"]}</span></div><div><strong>~{m["time"]} {U["min"]}</strong><span>{U["lab_kicker"].lower()}</span></div><div><strong>{t}/4</strong><span>{U["track"].lower()}</span></div></div>'
   body+=f'<h2>{U["map"]}</h2><div class="grid"><a class="card" href="#modulo-{mid}"><div class="overline"><span>{t}.1</span><span>~{m["time"]} {U["min"]}</span></div><h3>🧭 {E(m["title"])}</h3><p>{E(m["goal"])}</p></a></div>'
-  body+=f'<section class="band"><h2 class="text-2xl font-bold">{U["detail"]}</h2><article class="module-card" id="modulo-{mid}" data-inema-module="{mid}" data-inema-track="{t}"><p class="kicker">{U["module"].upper()} {t}.1</p><h2 class="text-2xl font-bold">{E(m["title"])}</h2><p>{E(m["goal"])}</p>{meter("modulo:"+mid)}'
+  body+=f'<section class="band"><h2 class="text-2xl font-bold">{U["detail"]}</h2><article class="module-card" id="modulo-{mid}" data-ARCKHÉ-module="{mid}" data-ARCKHÉ-track="{t}"><p class="kicker">{U["module"].upper()} {t}.1</p><h2 class="text-2xl font-bold">{E(m["title"])}</h2><p>{E(m["goal"])}</p>{meter("modulo:"+mid)}'
   for j,tp in enumerate(m['topics'],1):
    pid=f'p-{mid}-{j}'
    body+=f'<div class="topic-item"><button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="{pid}"><span class="number">{j}</span><span>{E(tp["title"])}</span></button><div class="topic-explanation" id="{pid}"><h4>{U["what"]}</h4><p>{E(tp["what"])}</p><h4>{U["why"]}</h4><p>{E(tp["why"])}</p><h4>{U["keys"]}</h4><p>{E(tp["keys"])}</p></div></div>'
@@ -96,19 +96,19 @@ def build(lang):
  cheat_lines=[]
  for i,m in enumerate(MODS):
   t=m['track'];mid=m['id'];topics=m['topics']
-  body=f'<div class="breadcrumbs"><a href="../../index.html">{U["home"]}</a> / <a href="index.html">{E(TR[t-1][0])}</a> / {U["breadcrumb_module"]} {t}.1</div><article id="modulo-{mid}" data-inema-module="{mid}" data-inema-track="{t}"><header class="hero"><div><p class="kicker">{U["module"].upper()} {t}.1 / {t} {U["of_total"]} 4</p><h1>{E(m["title"])}</h1><p>{E(m["goal"])}</p>{meter("modulo:"+mid)}</div><figure class="hero-panel">{diagram([tp["title"] for tp in topics][:6],COLORS[t-1])}<figcaption class="help-note">{E(U["module_hero_caption"])}</figcaption></figure></header>'
+  body=f'<div class="breadcrumbs"><a href="../../index.html">{U["home"]}</a> / <a href="index.html">{E(TR[t-1][0])}</a> / {U["breadcrumb_module"]} {t}.1</div><article id="modulo-{mid}" data-ARCKHÉ-module="{mid}" data-ARCKHÉ-track="{t}"><header class="hero"><div><p class="kicker">{U["module"].upper()} {t}.1 / {t} {U["of_total"]} 4</p><h1>{E(m["title"])}</h1><p>{E(m["goal"])}</p>{meter("modulo:"+mid)}</div><figure class="hero-panel">{diagram([tp["title"] for tp in topics][:6],COLORS[t-1])}<figcaption class="help-note">{E(U["module_hero_caption"])}</figcaption></figure></header>'
   body+=f'<div class="stats"><div><strong>{len(topics)}</strong><span>{U["steps_word"]}</span></div><div><strong>~{m["time"]} {U["min"]}</strong><span>{U["lab_kicker"].lower()}</span></div><div><strong>{t}/4</strong><span>{U["track"].lower()}</span></div><div><strong>3</strong><span>idiomas · languages</span></div></div><div class="reading-layout"><div>'
   cheat_lines.append(f'## {t}. {TR[t-1][0]}')
   for j,tp in enumerate(topics,1):
-   body+=f'<section class="topic inema-prose" id="topico-{j}" data-inema-topic="modulo-{mid}#topico-{j}"><h2><span class="number">{j}</span>{E(tp["title"])}</h2>'
-   body+=f'<div class="cmdbox"><pre><code>{E(tp["cmd"])}</code></pre><button data-copy-prev>{U["copy"]}</button></div><p class="see" data-inema-block="m{mid}-t{j}-see"><strong>{U["see"]}:</strong> {E(tp["see"])}</p>'
-   body+=f'<h3>{U["what"]}</h3><p data-inema-block="m{mid}-t{j}-p1">{E(tp["what"])}</p><h3>{U["why"]}</h3><p data-inema-block="m{mid}-t{j}-p2">{E(tp["why"])}</p><h3>{U["keys"]}</h3><p data-inema-block="m{mid}-t{j}-p3">{E(tp["keys"])}</p>'
-   body+=f'<aside class="tip"><h4>{U["fix"]}</h4><p data-inema-block="m{mid}-t{j}-fix">{E(tp["fix"])}</p></aside>'
+   body+=f'<section class="topic ARCKHÉ-prose" id="topico-{j}" data-ARCKHÉ-topic="modulo-{mid}#topico-{j}"><h2><span class="number">{j}</span>{E(tp["title"])}</h2>'
+   body+=f'<div class="cmdbox"><pre><code>{E(tp["cmd"])}</code></pre><button data-copy-prev>{U["copy"]}</button></div><p class="see" data-ARCKHÉ-block="m{mid}-t{j}-see"><strong>{U["see"]}:</strong> {E(tp["see"])}</p>'
+   body+=f'<h3>{U["what"]}</h3><p data-ARCKHÉ-block="m{mid}-t{j}-p1">{E(tp["what"])}</p><h3>{U["why"]}</h3><p data-ARCKHÉ-block="m{mid}-t{j}-p2">{E(tp["why"])}</p><h3>{U["keys"]}</h3><p data-ARCKHÉ-block="m{mid}-t{j}-p3">{E(tp["keys"])}</p>'
+   body+=f'<aside class="tip"><h4>{U["fix"]}</h4><p data-ARCKHÉ-block="m{mid}-t{j}-fix">{E(tp["fix"])}</p></aside>'
    fg=m.get('figures',{}).get(str(j))
    if fg:body+=figure(fg,COLORS[t-1],f'{mid}-{j}')
-   body+=f'<div class="actions"><button type="button" data-inema-read-toggle aria-pressed="false"><span class="inema-read-icon" aria-hidden="true">○</span><span class="inema-read-label" data-inema-read-label>{U["read"]}</span></button><button type="button" data-inema-doubt-toggle aria-pressed="false">{U["doubt"]}</button></div></section>'
+   body+=f'<div class="actions"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false"><span class="ARCKHÉ-read-icon" aria-hidden="true">○</span><span class="ARCKHÉ-read-label" data-ARCKHÉ-read-label>{U["read"]}</span></button><button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false">{U["doubt"]}</button></div></section>'
    cheat_lines+=[f'{sum(len(x["topics"]) for x in MODS[:i])+j}. {tp["title"]}']+['   '+x for x in tp['cmd'].split('\n')]+['']
-  body+='</div><nav class="toc" data-inema-toc aria-label="'+E(U["toc"])+'"><p class="kicker">'+U["toc"]+'</p><ul>'+''.join(f'<li><a class="inema-toc-link" href="#topico-{j}">{j}. {E(tp["title"])}</a></li>' for j,tp in enumerate(topics,1))+f'</ul><a href="#laboratorio">{U["lab_link"]}</a></nav></div>'
+  body+='</div><nav class="toc" data-ARCKHÉ-toc aria-label="'+E(U["toc"])+'"><p class="kicker">'+U["toc"]+'</p><ul>'+''.join(f'<li><a class="ARCKHÉ-toc-link" href="#topico-{j}">{j}. {E(tp["title"])}</a></li>' for j,tp in enumerate(topics,1))+f'</ul><a href="#laboratorio">{U["lab_link"]}</a></nav></div>'
   snippet='\n'.join(tp['cmd'] for tp in topics)
   body+=f'<section class="lab" id="laboratorio"><p class="kicker">{U["lab_kicker"]} / ~{m["time"]} {U["min"].upper()}</p><h2>{E(m["lab"])}</h2><p>{E(U["lab_note"])}</p><ol class="checklist">'
   for k,step in enumerate(m['steps'],1):body+=f'<li><label><input type="checkbox" data-task="{mid}-{k}"><span>{E(step)}</span></label></li>'
@@ -142,12 +142,12 @@ def assets(lang):
   for token in sorted(items,key=lambda t:t['start'],reverse=True):
    if token['value'] in ui:src=src[:token['start']]+json.dumps(ui[token['value']],ensure_ascii=False)+src[token['end']:]
   cid=course_id(lang)
-  src=src.replace('inema.oswork-v2.meta',f'inema.{cid}.meta').replace('oswork.task.',f'{cid}.task.')
+  src=src.replace('ARCKHÉ.oswork-v2.meta',f'ARCKHÉ.{cid}.meta').replace('oswork.task.',f'{cid}.task.')
   if lang!='pt':
    labels={'en':{'todas':'all','yellow':'yellow','green':'green','blue':'blue','pink':'pink','doubt':'question'},'es':{'todas':'todos','yellow':'amarillo','green':'verde','blue':'azul','pink':'rosa','doubt':'duda'}}[lang]
    src=src.replace(json.dumps(ui['Marcar com cor '],ensure_ascii=False)+' + c',json.dumps(ui['Marcar com cor '],ensure_ascii=False)+' + '+json.dumps(labels,ensure_ascii=False)+'[c]')
    src=src.replace('o.textContent = c;','o.textContent = '+json.dumps(labels,ensure_ascii=False)+'[c];')
-   src=src.replace("'inema-journey__tag', 'duvida'","'inema-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
+   src=src.replace("'ARCKHÉ-journey__tag', 'duvida'","'ARCKHÉ-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
   (dest/name).write_text(src)
 
 if __name__=='__main__':

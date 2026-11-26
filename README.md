@@ -17,12 +17,12 @@ Do terminal êÂ  sua pêÂ¡gina no ar, comando por comando. Quatro partes
    agente no servidor e `git pull`.
 4. **VisêÂ£o** ê¢â¬â Vercel (publica a cada push) e Supabase (banco e login), com as chaves fora do repositêÂ³rio.
 
-- PortuguêÂªs: https://inematds.github.io/oswork-quick/
-- English: https://inematds.github.io/oswork-quick/en/
-- EspaêÂ±ol: https://inematds.github.io/oswork-quick/es/
+- PortuguêÂªs: https://linnoff88-dev.github.io/arckhe-/
+- English: https://linnoff88-dev.github.io/arckhe-/en/
+- EspaêÂ±ol: https://linnoff88-dev.github.io/arckhe-/es/
 - Cola de comandos: `materiais/` (pêÂ¡gina e `.txt` por idioma).
 
-Formato INEMA v2: marcar como lido, dêÂºvidas, notas, "minha jornada" com exportaêÂ§êÂ£o, temas e
+Formato ARCKHÉ v2: marcar como lido, dêÂºvidas, notas, "minha jornada" com exportaêÂ§êÂ£o, temas e
 ajustes de leitura. Funciona sem cadastro; o progresso fica no navegador.
 
 Os comandos vêÂªm das documentaêÂ§êÂµes oficiais conferidas em 07/10/2026 (ver `FONTES.md`).
@@ -31,18 +31,18 @@ Telas e versêÂµes mudam: se algo aparecer diferente, cada passo tem um "Deu
 ## EdiêÂ§êÂ£o anterior
 
 A primeira ediêÂ§êÂ£o (organizaêÂ§êÂ£o com IA sem terminal, sete aulas, com vêÂ­deo do Nei) estêÂ¡ na tag
-[`v1-sem-terminal`](https://github.com/inematds/oswork-quick/tree/v1-sem-terminal). VêÂ­deos:
-https://inematds.github.io/oswork-quick/videos/
+[`v1-sem-terminal`](https://github.com/linnoff88-dev/oswork-quick/tree/v1-sem-terminal). VêÂ­deos:
+https://linnoff88-dev.github.io/arckhe-/videos/
 
 ## Editar
 
 ConteêÂºdo em `conteudo/{pt,en,es}.json`; pêÂ¡ginas geradas por `scripts/build.py`. Ver `AGENTS.md`.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-- Ficha do curso: https://www.inema.club/cursos/280-oswork-quick-do-terminal-a-sua-pagina-no-ar/
-- Guia: como aprender inteligêÂªncia artificial: https://www.inema.club/aprender-inteligencia-artificial/
-- Todos os cursos: https://www.inema.club/cursos/
+- Ficha do curso: https://www.ARCKHÉ AI/cursos/280-oswork-quick-do-terminal-a-sua-pagina-no-ar/
+- Guia: como aprender inteligêÂªncia artificial: https://www.ARCKHÉ AI/aprender-inteligencia-artificial/
+- Todos os cursos: https://www.ARCKHÉ AI/cursos/
 
 ---
 

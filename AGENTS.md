@@ -5,7 +5,7 @@ Atalho do OSWork, comando por comando: terminal do Windows (cmd) → pasta `proj
 SSH → repositório público/privado e GitHub Pages → a mesma navegaçêo numa VPS → visêo de
 Vercel e Supabase. Quatro trilhas de um módulo cada, 25 passos.
 
-- **Conta e autoria:** `inematds <inematds@gmail.com>`, author e committer.
+- **Conta e autoria:** `linnoff88-dev <linnoff88-dev@gmail.com>`, author e committer.
 - **Formato:** `formato-curso-v2` (camada de aprendizagem: progresso, dúvida, notas, jornada,
   temas, manifesto em toda página). Motor `assets/learn.*` + `assets/site.*` herdado do
   OSWork v2 (`../oswork`) sem alteraçêo; desenhos SVG em `scripts/figures.py`, também herdados.

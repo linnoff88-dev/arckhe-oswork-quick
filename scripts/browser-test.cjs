@@ -12,9 +12,9 @@ for(const lang of ['','en/','es/']){
    const ov=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);if(ov>0)fails.push(`${lang}${u} @${w} overflow ${ov}px`);}
   if(w===1366){
    await p.goto(`${BASE}/${lang}curso/trilha1/modulo-1-1.html`,{waitUntil:'networkidle'});
-   const btn=p.locator('#topico-1 [data-inema-read-toggle]');await btn.click();await p.reload({waitUntil:'networkidle'});
-   if(await p.locator('#topico-1 [data-inema-read-toggle]').getAttribute('aria-pressed')!=='true')fails.push(`${lang} marcar-lido não persistiu`);
-   const pct=await p.locator('[data-inema-meter-pct]').first().textContent();if(pct.trim()==='0%')fails.push(`${lang} medidor não mudou`);
+   const btn=p.locator('#topico-1 [data-ARCKHÉ-read-toggle]');await btn.click();await p.reload({waitUntil:'networkidle'});
+   if(await p.locator('#topico-1 [data-ARCKHÉ-read-toggle]').getAttribute('aria-pressed')!=='true')fails.push(`${lang} marcar-lido não persistiu`);
+   const pct=await p.locator('[data-ARCKHÉ-meter-pct]').first().textContent();if(pct.trim()==='0%')fails.push(`${lang} medidor não mudou`);
    await p.locator('#topico-2 [data-copy-prev]').click();const clip=await p.evaluate(()=>navigator.clipboard.readText());
    if(!clip.includes('mkdir'))fails.push(`${lang} copiar não levou o comando`);
    const n=await p.locator('[data-os-languages] a').count();if(n!==3)fails.push(`${lang} seletor de idioma com ${n} links`);

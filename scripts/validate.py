@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Portêo do OSWork Quick (na prática), formato INEMA v2.
+"""Portêo do OSWork Quick (na prática), formato ARCKHÉ v2.
 
 Confere nos três idiomas: meta e manifesto em toda página, manifesto batendo com os
 tópicos reais, ids únicos, links e âncoras locais, ≥1 SVG por módulo, comando +
@@ -23,10 +23,10 @@ class Parse(HTMLParser):
   if tag in ('a','link','script','iframe'):
    v=a.get('href',a.get('src'))
    if v:self.links.append(v)
-  if 'data-inema-topic' in a:self.topics.append(a['data-inema-topic'])
+  if 'data-ARCKHÉ-topic' in a:self.topics.append(a['data-ARCKHÉ-topic'])
   if tag=='svg':self.svg+=1
   if tag=='meta':self.meta[a.get('name')]=a.get('content')
-  if tag=='script' and 'data-inema-manifest' in a:self.cur=''
+  if tag=='script' and 'data-ARCKHÉ-manifest' in a:self.cur=''
  def handle_data(self,s):
   if self.cur is not None:self.cur+=s
  def handle_endtag(self,tag):
@@ -42,7 +42,7 @@ errors=[]
 for path,p in pages.items():
  lang=lang_of(path);cid='oswork-quick' if lang=='pt' else 'oswork-quick-'+lang
  if len(p.ids)!=len(set(p.ids)):errors.append(f'IDs duplicados: {path}')
- if p.meta.get('inema-course')!=cid:errors.append(f'Meta inema-course: {path}')
+ if p.meta.get('ARCKHÉ-course')!=cid:errors.append(f'Meta ARCKHÉ-course: {path}')
  if len(p.scripts)!=1:errors.append(f'Manifesto ausente: {path}')
  for link in p.links:
   u=urlsplit(link)

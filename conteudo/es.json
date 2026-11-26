@@ -23,7 +23,7 @@
   "cheat": "Chuleta de comandos",
   "progress": "Progreso",
   "of": "de",
-  "footer": "OSWork Quick · en la práctica · INEMA.CLUB · v2.0.0<br>Comandos verificados en la documentación oficial el 07/10/2026. El progreso y las notas se guardan en este navegador; expórtalos desde tu recorrido.",
+  "footer": "OSWork Quick · en la práctica · ARCKHÉ AI · v2.0.0<br>Comandos verificados en la documentación oficial el 07/10/2026. El progreso y las notas se guardan en este navegador; expórtalos desde tu recorrido.",
   "sources": "Fuentes",
   "home": "Inicio",
   "module": "Módulo",
@@ -67,7 +67,7 @@
   "real_note": "Los comandos provienen de la documentación oficial (Claude Code, Codex, GitHub CLI), verificada el 07/10/2026. Las pantallas y las versiones pueden cambiar: si algo aparece distinto, lee el mensaje con calma antes de repetir el comando."
  },
  "home": {
-  "kicker": "INEMA · OSWORK QUICK / EN LA PRÁCTICA",
+  "kicker": "ARCKHÉ · OSWORK QUICK / EN LA PRÁCTICA",
   "title_a": "De la terminal a tu página en línea, ",
   "title_b": "comando por comando.",
   "lead": "Abre la terminal de Windows, crea tu carpeta de proyectos, descubre dónde está todo, instala Claude Code o Codex, guarda el proyecto en GitHub con una clave SSH y llévalo a una VPS. Quien aprende a navegar en Windows navega en la VPS de la misma manera.",
