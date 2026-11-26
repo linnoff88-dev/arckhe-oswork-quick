@@ -3,17 +3,17 @@
 <head><meta charset="utf-8"><script>(function(){try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--leading',p.leading)}catch(e){document.documentElement.classList.add('dark')}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="inema-course" content="oswork-quick"><title>GitHub · OSWork Quick</title><meta name="description" content="Abra o terminal do Windows, crie a sua pasta de projetos, veja onde tudo fica, instale o Claude Code ou o Codex, guarde no GitHub com chave SSH e leve o projeto para uma VPS. Quem aprende a navegar no Windows navega na VPS do mesmo jeito."><meta property="og:title" content="OSWork Quick — comando por comando."><meta property="og:image" content="https://inematds.github.io/oswork-quick/capa/capa.png">
 <link rel="canonical" href="https://inematds.github.io/oswork-quick/curso/trilha2/index.html"><link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/oswork-quick/curso/trilha2/index.html"><link rel="alternate" hreflang="en" href="https://inematds.github.io/oswork-quick/en/curso/trilha2/index.html"><link rel="alternate" hreflang="es" href="https://inematds.github.io/oswork-quick/es/curso/trilha2/index.html"><link rel="alternate" hreflang="x-default" href="https://inematds.github.io/oswork-quick/curso/trilha2/index.html">
-<script type="application/json" data-inema-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visão: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visão", "topics": 6, "href": "../../curso/trilha4/modulo-4-1.html"}]}]}</script>
+<script type="application/json" data-inema-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visêo: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visêo", "topics": 6, "href": "../../curso/trilha4/modulo-4-1.html"}]}]}</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/learn.css">
 <style>:root{--track:#60a5fa}html:not(.dark){--track:#1d4ed8}pre code{white-space:pre-wrap}.see{border-left:3px solid var(--track);padding:6px 0 6px 14px;margin:12px 0}.cmdbox{margin:14px 0}.hero>*{min-width:0}pre{overflow-wrap:anywhere}</style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para conteúdo</a>
-<nav class="topnav" aria-label="Navegação principal">
+<nav class="topnav" aria-label="Navegaçêo principal">
 <div class="wrap">
 <div class="nav-main"><a class="brand" href="../../index.html">OSWork Quick<span aria-hidden="true">_</span></a><span aria-hidden="true">/</span><a class="text-sky-400" href="https://inema.club">INEMA.CLUB</a><span aria-hidden="true">-</span><a class="text-amber-700 dark:text-slate-300" href="https://inema.pro">PRO</a><span class="spacer"></span><button data-inema-journey-open>Minha jornada</button><button data-inema-appearance-toggle="#aparencia" aria-expanded="false">Aa · Aparência</button><button onclick="toggleTheme()" aria-label="Alternar tema claro e escuro">◐ Tema</button>
 </div>
-<div class="nav-tracks"><a href="../../curso/trilha1/index.html" >T1<span class="long"> · Seu computador</span></a><a href="../../curso/trilha2/index.html" aria-current="page">T2<span class="long"> · GitHub</span></a><a href="../../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../../curso/trilha4/index.html" >T4<span class="long"> · Visão: Vercel e Supabase</span></a><a href="../../materiais/index.html">Cola de comandos</a>
+<div class="nav-tracks"><a href="../../curso/trilha1/index.html" >T1<span class="long"> · Seu computador</span></a><a href="../../curso/trilha2/index.html" aria-current="page">T2<span class="long"> · GitHub</span></a><a href="../../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../../curso/trilha4/index.html" >T4<span class="long"> · Visêo: Vercel e Supabase</span></a><a href="../../materiais/index.html">Cola de comandos</a>
 </div>
 <div class="language-nav" data-os-languages><a href="index.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a><a href="../../en/curso/trilha2/index.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha2/index.html" hreflang="es" lang="es">Español</a>
 </div>
@@ -42,7 +42,7 @@
 </div>
 <div><strong>6</strong><span>passos</span>
 </div>
-<div><strong>~20 min</strong><span>mão na massa</span>
+<div><strong>~20 min</strong><span>mêo na massa</span>
 </div>
 <div><strong>2/4</strong><span>trilha</span>
 </div>
@@ -67,15 +67,15 @@
 <h4>O que é</h4>
 <p>Use o mesmo e-mail da sua conta do GitHub. É feito uma vez por computador.</p>
 <h4>Por que aprender</h4>
-<p>Cada versão salva leva o seu nome. O GitHub usa o e-mail para ligar as versões à sua conta.</p>
+<p>Cada versêo salva leva o seu nome. O GitHub usa o e-mail para ligar as versões à sua conta.</p>
 <h4>Conceitos-chave</h4>
-<p>git config: ajusta o Git. --global: vale para todos os projetos deste computador. Commit: uma versão salva do projeto, com autor e mensagem.</p>
+<p>git config: ajusta o Git. --global: vale para todos os projetos deste computador. Commit: uma versêo salva do projeto, com autor e mensagem.</p>
 </div>
 </div>
 <div class="topic-item"><button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="p-2-1-2"><span class="number">2</span><span>Crie a sua chave SSH</span></button>
 <div class="topic-explanation" id="p-2-1-2">
 <h4>O que é</h4>
-<p>Aperte Enter nas 3 perguntas para aceitar o local padrão e seguir sem senha extra. Depois o explorer abre a pasta onde as chaves ficaram.</p>
+<p>Aperte Enter nas 3 perguntas para aceitar o local padrêo e seguir sem senha extra. Depois o explorer abre a pasta onde as chaves ficaram.</p>
 <h4>Por que aprender</h4>
 <p>A chave SSH é a sua identidade sem senha: o GitHub e a VPS reconhecem o seu computador por ela.</p>
 <h4>Conceitos-chave</h4>
@@ -89,13 +89,13 @@
 <h4>Por que aprender</h4>
 <p>Um comando faz o login e manda a sua chave pública para a conta, sem abrir configurações no site.</p>
 <h4>Conceitos-chave</h4>
-<p>gh auth login: entra na sua conta do GitHub pelo terminal. Protocolo SSH: o Git passa a usar a sua chave em vez de senha. ssh -T: testa a conexão sem abrir nada.</p>
+<p>gh auth login: entra na sua conta do GitHub pelo terminal. Protocolo SSH: o Git passa a usar a sua chave em vez de senha. ssh -T: testa a conexêo sem abrir nada.</p>
 </div>
 </div>
 <div class="topic-item"><button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="p-2-1-4"><span class="number">4</span><span>Crie o repositório e envie o projeto</span></button>
 <div class="topic-explanation" id="p-2-1-4">
 <h4>O que é</h4>
-<p>git init liga o Git na pasta, add e commit salvam a primeira versão, e o gh cria o repositório e envia tudo. Para privado, troque --public por --private.</p>
+<p>git init liga o Git na pasta, add e commit salvam a primeira versêo, e o gh cria o repositório e envia tudo. Para privado, troque --public por --private.</p>
 <h4>Por que aprender</h4>
 <p>Público: qualquer pessoa vê (necessário para Pages grátis). Privado: só você e quem você convidar. Você decide por projeto.</p>
 <h4>Conceitos-chave</h4>
@@ -115,11 +115,11 @@
 <div class="topic-item"><button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="p-2-1-6"><span class="number">6</span><span>A rotina de todo dia</span></button>
 <div class="topic-explanation" id="p-2-1-6">
 <h4>O que é</h4>
-<p>Mudou algo? Veja o que mudou, salve uma versão com uma frase e envie. Ou peça ao agente: salve e envie para o GitHub.</p>
+<p>Mudou algo? Veja o que mudou, salve uma versêo com uma frase e envie. Ou peça ao agente: salve e envie para o GitHub.</p>
 <h4>Por que aprender</h4>
-<p>Cada commit é um ponto de volta. Se algo quebrar, dá para recuperar a versão anterior.</p>
+<p>Cada commit é um ponto de volta. Se algo quebrar, dá para recuperar a versêo anterior.</p>
 <h4>Conceitos-chave</h4>
-<p>git status: mostra o que mudou desde a última versão. Mensagem do commit: uma frase que diz o que mudou, para você se achar depois.</p>
+<p>git status: mostra o que mudou desde a última versêo. Mensagem do commit: uma frase que diz o que mudou, para você se achar depois.</p>
 </div>
 </div>
 <div class="actions"><a class="button primary" href="modulo-2-1.html">Ver completo →</a><button data-modal-src="modulo-2-1.html">Ver em modal</button>

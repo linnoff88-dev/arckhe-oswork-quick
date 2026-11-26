@@ -3,7 +3,7 @@
 
 Formato INEMA v2: camada de aprendizagem (assets/learn.*), manifesto em toda página,
 anti-FOUC, ids estáveis. Cada idioma é renderizado do seu próprio JSON; comandos,
-nomes de arquivo e ids são idênticos nos três.
+nomes de arquivo e ids sêo idênticos nos três.
 """
 import json,os,re,html,shutil,sys
 from pathlib import Path
@@ -15,8 +15,8 @@ LANGS={'pt':('pt-BR','Português'),'en':('en','English'),'es':('es','Español')}
 COLORS=['#34d399','#60a5fa','#c084fc','#fbbf24'];LIGHT=['#047857','#1d4ed8','#7e22ce','#92400e']
 TIMES=[25,20,20,10]
 # Nomes de exemplo dentro dos comandos, por idioma. O resto do comando é sempre o do PT.
-EXAMPLES={'en':[('projetos','projects'),('meu-site','my-site'),('SeuNome','YourName'),('SEU-USUARIO','YOUR-USER'),('IP-DA-VPS','VPS-IP'),('Seu Nome','Your Name'),('seu@email.com','you@email.com'),('seudominio.com.br','yourdomain.com'),('primeira versão','first version'),('o que mudou','what changed'),('nova versão','new version')],
- 'es':[('projetos','proyectos'),('meu-site','mi-sitio'),('SeuNome','TuNombre'),('SEU-USUARIO','TU-USUARIO'),('IP-DA-VPS','IP-DE-LA-VPS'),('Seu Nome','Tu Nombre'),('seu@email.com','tu@correo.com'),('seudominio.com.br','tudominio.com'),('primeira versão','primera versión'),('o que mudou','qué cambió'),('nova versão','nueva versión')]}
+EXAMPLES={'en':[('projetos','projects'),('meu-site','my-site'),('SeuNome','YourName'),('SEU-USUARIO','YOUR-USER'),('IP-DA-VPS','VPS-IP'),('Seu Nome','Your Name'),('seu@email.com','you@email.com'),('seudominio.com.br','yourdomain.com'),('primeira versêo','first version'),('o que mudou','what changed'),('nova versêo','new version')],
+ 'es':[('projetos','proyectos'),('meu-site','mi-sitio'),('SeuNome','TuNombre'),('SEU-USUARIO','TU-USUARIO'),('IP-DA-VPS','IP-DE-LA-VPS'),('Seu Nome','Tu Nombre'),('seu@email.com','tu@correo.com'),('seudominio.com.br','tudominio.com'),('primeira versêo','primera versión'),('o que mudou','qué cambió'),('nova versêo','nueva versión')]}
 def localize_cmd(cmd,lang):
  for a,b in EXAMPLES.get(lang,[]):cmd=cmd.replace(a,b)
  return cmd

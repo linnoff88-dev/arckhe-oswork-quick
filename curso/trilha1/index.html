@@ -3,17 +3,17 @@
 <head><meta charset="utf-8"><script>(function(){try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--leading',p.leading)}catch(e){document.documentElement.classList.add('dark')}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="inema-course" content="oswork-quick"><title>Seu computador · OSWork Quick</title><meta name="description" content="Abra o terminal do Windows, crie a sua pasta de projetos, veja onde tudo fica, instale o Claude Code ou o Codex, guarde no GitHub com chave SSH e leve o projeto para uma VPS. Quem aprende a navegar no Windows navega na VPS do mesmo jeito."><meta property="og:title" content="OSWork Quick — comando por comando."><meta property="og:image" content="https://inematds.github.io/oswork-quick/capa/capa.png">
 <link rel="canonical" href="https://inematds.github.io/oswork-quick/curso/trilha1/index.html"><link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/oswork-quick/curso/trilha1/index.html"><link rel="alternate" hreflang="en" href="https://inematds.github.io/oswork-quick/en/curso/trilha1/index.html"><link rel="alternate" hreflang="es" href="https://inematds.github.io/oswork-quick/es/curso/trilha1/index.html"><link rel="alternate" hreflang="x-default" href="https://inematds.github.io/oswork-quick/curso/trilha1/index.html">
-<script type="application/json" data-inema-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visão: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visão", "topics": 6, "href": "../../curso/trilha4/modulo-4-1.html"}]}]}</script>
+<script type="application/json" data-inema-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visêo: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visêo", "topics": 6, "href": "../../curso/trilha4/modulo-4-1.html"}]}]}</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/learn.css">
 <style>:root{--track:#34d399}html:not(.dark){--track:#047857}pre code{white-space:pre-wrap}.see{border-left:3px solid var(--track);padding:6px 0 6px 14px;margin:12px 0}.cmdbox{margin:14px 0}.hero>*{min-width:0}pre{overflow-wrap:anywhere}</style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para conteúdo</a>
-<nav class="topnav" aria-label="Navegação principal">
+<nav class="topnav" aria-label="Navegaçêo principal">
 <div class="wrap">
 <div class="nav-main"><a class="brand" href="../../index.html">OSWork Quick<span aria-hidden="true">_</span></a><span aria-hidden="true">/</span><a class="text-sky-400" href="https://inema.club">INEMA.CLUB</a><span aria-hidden="true">-</span><a class="text-amber-700 dark:text-slate-300" href="https://inema.pro">PRO</a><span class="spacer"></span><button data-inema-journey-open>Minha jornada</button><button data-inema-appearance-toggle="#aparencia" aria-expanded="false">Aa · Aparência</button><button onclick="toggleTheme()" aria-label="Alternar tema claro e escuro">◐ Tema</button>
 </div>
-<div class="nav-tracks"><a href="../../curso/trilha1/index.html" aria-current="page">T1<span class="long"> · Seu computador</span></a><a href="../../curso/trilha2/index.html" >T2<span class="long"> · GitHub</span></a><a href="../../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../../curso/trilha4/index.html" >T4<span class="long"> · Visão: Vercel e Supabase</span></a><a href="../../materiais/index.html">Cola de comandos</a>
+<div class="nav-tracks"><a href="../../curso/trilha1/index.html" aria-current="page">T1<span class="long"> · Seu computador</span></a><a href="../../curso/trilha2/index.html" >T2<span class="long"> · GitHub</span></a><a href="../../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../../curso/trilha4/index.html" >T4<span class="long"> · Visêo: Vercel e Supabase</span></a><a href="../../materiais/index.html">Cola de comandos</a>
 </div>
 <div class="language-nav" data-os-languages><a href="index.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a><a href="../../en/curso/trilha1/index.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha1/index.html" hreflang="es" lang="es">Español</a>
 </div>
@@ -42,7 +42,7 @@
 </div>
 <div><strong>7</strong><span>passos</span>
 </div>
-<div><strong>~25 min</strong><span>mão na massa</span>
+<div><strong>~25 min</strong><span>mêo na massa</span>
 </div>
 <div><strong>1/4</strong><span>trilha</span>
 </div>
@@ -107,7 +107,7 @@
 <h4>O que é</h4>
 <p>O winget é o instalador de programas que já vem no Windows 10 e 11. Ele baixa cada programa da fonte oficial.</p>
 <h4>Por que aprender</h4>
-<p>Git guarda versões, gh conversa com o GitHub e Node é necessário para instalar o Codex. Sem eles as partes 2 e 3 não funcionam.</p>
+<p>Git guarda versões, gh conversa com o GitHub e Node é necessário para instalar o Codex. Sem eles as partes 2 e 3 nêo funcionam.</p>
 <h4>Conceitos-chave</h4>
 <p>winget: instalador do Windows por linha de comando. Git: programa que guarda o histórico do projeto. gh (GitHub CLI): o GitHub dentro do terminal. Node: motor que roda programas em JavaScript, como o Codex.</p>
 </div>
@@ -117,9 +117,9 @@
 <h4>O que é</h4>
 <p>Escolha um, ou os dois. Na primeira vez que abrir, o agente pede para entrar: use a sua assinatura (Claude Pro ou Max, ChatGPT Plus ou Pro).</p>
 <h4>Por que aprender</h4>
-<p>O agente é quem trabalha por você dentro da pasta: lê, cria e altera arquivos com a sua autorização.</p>
+<p>O agente é quem trabalha por você dentro da pasta: lê, cria e altera arquivos com a sua autorizaçêo.</p>
 <h4>Conceitos-chave</h4>
-<p>Agente: uma IA que executa tarefas no seu computador, não só conversa. Claude Code: o agente da Anthropic. Codex: o agente da OpenAI. Assinatura: o login da sua conta, sem chave de API.</p>
+<p>Agente: uma IA que executa tarefas no seu computador, nêo só conversa. Claude Code: o agente da Anthropic. Codex: o agente da OpenAI. Assinatura: o login da sua conta, sem chave de API.</p>
 </div>
 </div>
 <div class="topic-item"><button onclick="toggleTopic(this)" aria-expanded="false" aria-controls="p-1-1-7"><span class="number">7</span><span>Trabalhe dentro da pasta do projeto</span></button>
@@ -129,7 +129,7 @@
 <h4>Por que aprender</h4>
 <p>Aqui o ciclo fecha: você pede, o agente cria, e você confere no dir, no Explorador e no navegador.</p>
 <h4>Conceitos-chave</h4>
-<p>index.html: a página principal de um site. AGENTS.md: arquivo de instruções que o agente lê ao abrir a pasta. start: abre um arquivo com o programa padrão do Windows.</p>
+<p>index.html: a página principal de um site. AGENTS.md: arquivo de instruções que o agente lê ao abrir a pasta. start: abre um arquivo com o programa padrêo do Windows.</p>
 </div>
 </div>
 <div class="actions"><a class="button primary" href="modulo-1-1.html">Ver completo →</a><button data-modal-src="modulo-1-1.html">Ver em modal</button>

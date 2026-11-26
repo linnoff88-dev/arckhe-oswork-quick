@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Portão do OSWork Quick (na prática), formato INEMA v2.
+"""Portêo do OSWork Quick (na prática), formato INEMA v2.
 
 Confere nos três idiomas: meta e manifesto em toda página, manifesto batendo com os
 tópicos reais, ids únicos, links e âncoras locais, ≥1 SVG por módulo, comando +
@@ -12,8 +12,8 @@ from urllib.parse import urlsplit,unquote
 import json,re
 ROOT=Path(__file__).resolve().parents[1]
 LANGS=('pt','en','es')
-EXAMPLES={'en':[('projects','projetos'),('my-site','meu-site'),('YourName','SeuNome'),('YOUR-USER','SEU-USUARIO'),('VPS-IP','IP-DA-VPS'),('Your Name','Seu Nome'),('you@email.com','seu@email.com'),('yourdomain.com','seudominio.com.br'),('first version','primeira versão'),('what changed','o que mudou'),('new version','nova versão')],
- 'es':[('proyectos','projetos'),('mi-sitio','meu-site'),('TuNombre','SeuNome'),('TU-USUARIO','SEU-USUARIO'),('IP-DE-LA-VPS','IP-DA-VPS'),('Tu Nombre','Seu Nome'),('tu@correo.com','seu@email.com'),('tudominio.com','seudominio.com.br'),('primera versión','primeira versão'),('qué cambió','o que mudou'),('nueva versión','nova versão')]}
+EXAMPLES={'en':[('projects','projetos'),('my-site','meu-site'),('YourName','SeuNome'),('YOUR-USER','SEU-USUARIO'),('VPS-IP','IP-DA-VPS'),('Your Name','Seu Nome'),('you@email.com','seu@email.com'),('yourdomain.com','seudominio.com.br'),('first version','primeira versêo'),('what changed','o que mudou'),('new version','nova versêo')],
+ 'es':[('proyectos','projetos'),('mi-sitio','meu-site'),('TuNombre','SeuNome'),('TU-USUARIO','SEU-USUARIO'),('IP-DE-LA-VPS','IP-DA-VPS'),('Tu Nombre','Seu Nome'),('tu@correo.com','seu@email.com'),('tudominio.com','seudominio.com.br'),('primera versión','primeira versêo'),('qué cambió','o que mudou'),('nueva versión','nova versêo')]}
 class Parse(HTMLParser):
  def __init__(self):super().__init__();self.ids=[];self.links=[];self.topics=[];self.scripts=[];self.cur=None;self.svg=0;self.meta={};self.lang=None
  def handle_starttag(self,tag,attrs):
@@ -70,12 +70,12 @@ for l in ('en','es'):
    cmd=tl['cmd']
    for a,b in EXAMPLES[l]:cmd=cmd.replace(a,b)
    if cmd!=tp['cmd']:errors.append(f'{l}: comando diferente em {i+1}.{j}: {tl["cmd"]!r}')
-   if l!='pt' and tl['what']==tp['what']:errors.append(f'{l}: {i+1}.{j} parece não traduzido')
+   if l!='pt' and tl['what']==tp['what']:errors.append(f'{l}: {i+1}.{j} parece nêo traduzido')
   if set(mp.get('figures',{}))!=set(ml.get('figures',{})):errors.append(f'{l}: figuras divergentes no módulo {i+1}')
  for key in data['pt']['ui']:
   if key not in data[l]['ui']:errors.append(f'{l}: ui sem {key}')
 # Sobras de português nas páginas EN/ES
-PT=re.compile(r'\b(você|não|também|então|pasta pessoal|Marcar como lido|Próximo|meu-site|projetos|SeuNome|SEU-USUARIO|IP-DA-VPS|seu@email)\b',re.I)
+PT=re.compile(r'\b(você|nêo|também|entêo|pasta pessoal|Marcar como lido|Próximo|meu-site|projetos|SeuNome|SEU-USUARIO|IP-DA-VPS|seu@email)\b',re.I)
 for path,p in pages.items():
  if lang_of(path)!='pt':
   text=re.sub(r'<script[\s\S]*?</script>','',path.read_text())

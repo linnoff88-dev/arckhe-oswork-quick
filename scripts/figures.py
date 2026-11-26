@@ -1,4 +1,4 @@
-"""Desenhos SVG do formato INEMA v2, herdados do OSWork v2 sem alteração."""
+"""Desenhos SVG do formato INEMA v2, herdados do OSWork v2 sem alteraçêo."""
 import html
 E=html.escape
 

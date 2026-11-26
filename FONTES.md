@@ -1,6 +1,6 @@
 # Fontes
 
-- [Claude Code — instalação](https://code.claude.com/docs/en/setup)
+- [Claude Code — instalaçêo](https://code.claude.com/docs/en/setup)
 - [Codex CLI](https://github.com/openai/codex)
 - [GitHub CLI — gh auth login](https://cli.github.com/manual/gh_auth_login)
 - [GitHub Pages](https://docs.github.com/pages)
