@@ -128,4 +128,4 @@ Windows y VPS, lado a lado
    %USERPROFILE%        ~                carpeta personal
    explorer .           ls               ver la carpeta
 
-https://linnoff88-dev.github.io/arckhe-/es/
+https://linnoff88-dev.github.io/arckhe-oswork-quick/arckhe-/es/

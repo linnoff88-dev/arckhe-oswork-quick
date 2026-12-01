@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from figures import diagram,figure
 E=html.escape
-BASE='https://linnoff88-dev.github.io/arckhe-/'
+BASE='https://linnoff88-dev.github.io/arckhe-oswork-quick/arckhe-/'
 LANGS={'pt':('pt-BR','Português'),'en':('en','English'),'es':('es','Español')}
 COLORS=['#34d399','#60a5fa','#c084fc','#fbbf24'];LIGHT=['#047857','#1d4ed8','#7e22ce','#92400e']
 TIMES=[25,20,20,10]

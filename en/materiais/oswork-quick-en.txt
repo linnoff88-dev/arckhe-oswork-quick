@@ -128,4 +128,4 @@ Windows and VPS side by side
    %USERPROFILE%        ~                home folder
    explorer .           ls               view the folder
 
-https://linnoff88-dev.github.io/arckhe-/en/
+https://linnoff88-dev.github.io/arckhe-oswork-quick/arckhe-/en/

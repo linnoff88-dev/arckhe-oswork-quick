@@ -6,7 +6,7 @@ def diagram(labels,color='#34d399',hero=False):
  rows=[]
  for i,label in enumerate(labels):
   x=20+(i%2)*235;y=25+(i//2)*90
-  rows.append(f'<rect x="{x}" y="{y}" width="215" height="65" rx="10" fill="#152234" stroke="{color if i%2==0 else "#38bdf8"}"/><text x="{x+16}" y="{y+25}" fill="#cbd5e1" font-size="10" font-family="monospace">0{i+1} / OSWORK</text><text x="{x+16}" y="{y+47}" fill="#f1f5f9" font-size="14" font-family="sans-serif">{E(label)}</text>')
+  rows.append(f'<rect x="{x}" y="{y}" width="215" height="65" rx="10" fill="#152234" stroke="{color if i%2==0 else "#697B93"}"/><text x="{x+16}" y="{y+25}" fill="#cbd5e1" font-size="10" font-family="monospace">0{i+1} / OSWORK</text><text x="{x+16}" y="{y+47}" fill="#f1f5f9" font-size="14" font-family="sans-serif">{E(label)}</text>')
   if i+2<len(labels):rows.append(f'<path d="M{x+100} {y+65}v25" stroke="{color}" stroke-width="2"/>')
  return f'<svg class="w-full h-auto" viewBox="0 0 490 {50+((len(labels)+1)//2)*90}" role="img" aria-label="{E(" → ".join(labels))}"><defs><filter id="glow"><feGaussianBlur stdDeviation="1"/></filter></defs><path d="M10 10H480V{35+((len(labels)+1)//2)*90}H10Z" fill="none" stroke="#334155" stroke-dasharray="3 7"/>{"".join(rows)}</svg>'
 
@@ -18,7 +18,7 @@ def _box(x,y,w,h,color,title,sub=None):
  return out
 
 def figure(spec,color,uid):
- kind=spec['kind'];alt2={'#34d399':'#38bdf8','#60a5fa':'#34d399','#c084fc':'#38bdf8','#fbbf24':'#38bdf8'}.get(color,'#38bdf8')
+ kind=spec['kind'];alt2={'#34d399':'#697B93','#60a5fa':'#34d399','#c084fc':'#697B93','#fbbf24':'#697B93'}.get(color,'#697B93')
  if kind=='grid':
   items=spec['items'];per=4;w=110;gap=10;rows=(len(items)+per-1)//per;h=44
   svg=''
@@ -66,7 +66,7 @@ def figure(spec,color,uid):
   items=spec['items'];svg=f'<path d="M30 40h430" stroke="#475569" stroke-width="2"/>';n=len(items)
   for k,it in enumerate(items):
    t,sub=(it,None) if isinstance(it,str) else it;x=30+k*(430/max(n-1,1))
-   svg+=f'<circle cx="{x}" cy="40" r="9" fill="#152234" stroke="{color if k%2==0 else "#38bdf8"}" stroke-width="3"/>'
+   svg+=f'<circle cx="{x}" cy="40" r="9" fill="#152234" stroke="{color if k%2==0 else "#697B93"}" stroke-width="3"/>'
    anchor='start' if k==0 else ('end' if k==n-1 else 'middle')
    svg+=f'<text x="{x}" y="72" text-anchor="{anchor}" fill="#f1f5f9" font-size="14" font-family="sans-serif">{E(t)}</text>'
    if sub:svg+=f'<text x="{x}" y="22" text-anchor="{anchor}" fill="#94a3b8" font-size="11" font-family="monospace">{E(sub)}</text>'
