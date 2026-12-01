@@ -1,8 +1,8 @@
 ï»¿# OSWork Quick ê¢â¬â na prêÂ¡tica
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -31,7 +31,7 @@ Telas e versêÂµes mudam: se algo aparecer diferente, cada passo tem um "Deu
 ## EdiêÂ§êÂ£o anterior
 
 A primeira ediêÂ§êÂ£o (organizaêÂ§êÂ£o com IA sem terminal, sete aulas, com vêÂ­deo do Nei) estêÂ¡ na tag
-[`v1-sem-terminal`](https://github.com/linnoff88-dev/oswork-quick/tree/v1-sem-terminal). VêÂ­deos:
+[`v1-sem-terminal`](https://github.com/linnoff88-dev/arckhe-oswork-quick/tree/v1-sem-terminal). VêÂ­deos:
 https://linnoff88-dev.github.io/arckhe-/videos/
 
 ## Editar
@@ -47,6 +47,6 @@ ConteêÂºdo em `conteudo/{pt,en,es}.json`; pêÂ¡ginas geradas por `scrip
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

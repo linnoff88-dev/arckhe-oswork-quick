@@ -12,6 +12,6 @@ for attempt in range(720):
    assert 'Check passed' in (ROOT/f'verification/check-final-{key}.log').read_text()
   publish()
   subprocess.run(['node','video-production/send_final_v3.mjs'],cwd=REPO,check=True)
-  (ROOT/'STATUS.md').write_text('# OSWork Quick — concluído\n\nTrês vídeos completos, MP4 e SRT, publicados na release v1.1.0. Guia atualizado por git e links enviados ao bot v3.\nhttps://linnoff88-dev.github.io/arckhe-/videos/\nhttps://github.com/linnoff88-dev/oswork-quick/releases/tag/v1.1.0\n')
+  (ROOT/'STATUS.md').write_text('# OSWork Quick — concluído\n\nTrês vídeos completos, MP4 e SRT, publicados na release v1.1.0. Guia atualizado por git e links enviados ao bot v3.\nhttps://linnoff88-dev.github.io/arckhe-/videos/\nhttps://github.com/linnoff88-dev/arckhe-oswork-quick/releases/tag/v1.1.0\n')
   break
  time.sleep(60)

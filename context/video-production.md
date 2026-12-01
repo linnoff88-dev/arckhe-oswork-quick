@@ -8,7 +8,7 @@ Verificações: os 21 projetos de prévia passaram no HyperFrames check. Contact
 
 Serviços systemd de usuário: oswork-quick-submit-blocks; oswork-quick-monitor-blocks; oswork-quick-produce-blocks; oswork-quick-assemble-languages; oswork-quick-publish-finished.
 
-Estado canônico: output/oswork-quick/blocos/manifest.json; verification/blocos-downloads.json; verification/production.json; verification/publication.json; verification/telegram-final.json. Nunca reenviar bloco com ID confirmado.
+Estado canônico: output/arckhe-oswork-quick/blocos/manifest.json; verification/blocos-downloads.json; verification/production.json; verification/publication.json; verification/telegram-final.json. Nunca reenviar bloco com ID confirmado.
 
 Fluxo persistente: geraçêo pela sessêo autenticada do promoavatar3; download; transcriçêo Groq com tempos reais; alinhamento; verificaçêo; render; junçêo dos sete blocos por idioma; publicaçêo MP4/SRT em release v1.1.0, página videos/ e links no botv3. Publicaçêo depende de todos os 21 blocos renderizados, alinhamento >0.90 e decodificaçêo integral sem erros.
 
