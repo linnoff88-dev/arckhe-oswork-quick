@@ -1,4 +1,4 @@
-"""Desenhos SVG do formato ARCKHÉ v2, herdados do OSWork v2 sem alteraçêo."""
+"""Desenhos SVG do formato ARCKHÉ v2, herdados do OSWork v2 sem alteração."""
 import html
 E=html.escape
 

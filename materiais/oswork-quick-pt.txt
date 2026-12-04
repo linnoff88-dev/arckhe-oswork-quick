@@ -53,7 +53,7 @@ OSWORK QUICK — COLA DE COMANDOS
    cd %USERPROFILE%\projetos\meu-site
    git init
    git add .
-   git commit -m "primeira versêo"
+   git commit -m "primeira versão"
    git branch -M main
    gh repo create meu-site --public --source=. --push
 
@@ -73,7 +73,7 @@ OSWORK QUICK — COLA DE COMANDOS
 15. Entre na VPS
    ssh root@IP-DA-VPS
 
-16. Mesma navegaçêo, outros nomes
+16. Mesma navegação, outros nomes
    mkdir -p ~/projetos
    cd ~/projetos
    ls
@@ -97,10 +97,10 @@ OSWORK QUICK — COLA DE COMANDOS
    ls
    exit
 
-## 4. Visêo: Vercel e Supabase
+## 4. Visão: Vercel e Supabase
 20. O que a Vercel faz
    git add .
-   git commit -m "nova versêo"
+   git commit -m "nova versão"
    git push
 
 21. Ligue o repositório na Vercel

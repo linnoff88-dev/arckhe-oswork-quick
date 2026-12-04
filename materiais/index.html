@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><script>(function(){try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--leading',p.leading)}catch(e){document.documentElement.classList.add('dark')}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ARCKHÉ-course" content="oswork-quick"><title>Cola de comandos · OSWork Quick</title><meta name="description" content="Abra o terminal do Windows, crie a sua pasta de projetos, veja onde tudo fica, instale o Claude Code ou o Codex, guarde no GitHub com chave SSH e leve o projeto para uma VPS. Quem aprende a navegar no Windows navega na VPS do mesmo jeito."><meta property="og:title" content="OSWork Quick — comando por comando."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-oswork-quick/arckhe-/capa/capa.png">
 <link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/materiais/index.html"><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/materiais/index.html"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/en/materiais/index.html"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/es/materiais/index.html"><link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/materiais/index.html">
-<script type="application/json" data-ARCKHÉ-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visêo: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visêo", "topics": 6, "href": "../curso/trilha4/modulo-4-1.html"}]}]}</script>
+<script type="application/json" data-ARCKHÉ-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visão: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visão", "topics": 6, "href": "../curso/trilha4/modulo-4-1.html"}]}]}</script>
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/learn.css">
 <style>:root{--track:#34d399}html:not(.dark){--track:#047857}pre code{white-space:pre-wrap}.see{border-left:3px solid var(--track);padding:6px 0 6px 14px;margin:12px 0}.cmdbox{margin:14px 0}.hero>*{min-width:0}pre{overflow-wrap:anywhere}
 /* === ARCKHÉ Responsive === */
@@ -37,11 +37,11 @@
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para conteúdo</a>
-<nav class="topnav" aria-label="Navegaçêo principal">
+<nav class="topnav" aria-label="Navegação principal">
 <div class="wrap">
 <div class="nav-main"><a class="brand" href="../index.html">OSWork Quick<span aria-hidden="true">_</span></a><span aria-hidden="true">/</span><a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a><span aria-hidden="true">-</span><a class="text-amber-700 dark:text-slate-300" href="https://linnoff88-dev.github.io/arckhe-ai/">PRO</a><span class="spacer"></span><button data-ARCKHÉ-journey-open>Minha jornada</button><button data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false">Aa · Aparência</button><button onclick="toggleTheme()" aria-label="Alternar tema claro e escuro">◐ Tema</button>
 </div>
-<div class="nav-tracks"><a href="../curso/trilha1/index.html" aria-current="page">T1<span class="long"> · Seu computador</span></a><a href="../curso/trilha2/index.html" >T2<span class="long"> · GitHub</span></a><a href="../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../curso/trilha4/index.html" >T4<span class="long"> · Visêo: Vercel e Supabase</span></a><a href="../materiais/index.html">Cola de comandos</a>
+<div class="nav-tracks"><a href="../curso/trilha1/index.html" aria-current="page">T1<span class="long"> · Seu computador</span></a><a href="../curso/trilha2/index.html" >T2<span class="long"> · GitHub</span></a><a href="../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../curso/trilha4/index.html" >T4<span class="long"> · Visão: Vercel e Supabase</span></a><a href="../materiais/index.html">Cola de comandos</a>
 </div>
 <div class="language-nav" data-os-languages><a href="index.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a><a href="../en/materiais/index.html" hreflang="en" lang="en">English</a><a href="../es/materiais/index.html" hreflang="es" lang="es">Español</a>
 </div>
@@ -140,7 +140,7 @@ ssh -T git@github.com</code>
 <pre><code>cd %USERPROFILE%\projetos\meu-site
 git init
 git add .
-git commit -m &quot;primeira versêo&quot;
+git commit -m &quot;primeira versão&quot;
 git branch -M main
 gh repo create meu-site --public --source=. --push</code>
 </pre><button data-copy-prev>Copiar bloco</button>
@@ -162,7 +162,7 @@ git push</code>
 <h3>Entre na VPS</h3>
 <pre><code>ssh root@IP-DA-VPS</code>
 </pre><button data-copy-prev>Copiar bloco</button>
-<h3>Mesma navegaçêo, outros nomes</h3>
+<h3>Mesma navegação, outros nomes</h3>
 <pre><code>mkdir -p ~/projetos
 cd ~/projetos
 ls
@@ -188,10 +188,10 @@ exit</code>
 </pre><button data-copy-prev>Copiar bloco</button>
 </section>
 <section class="band">
-<h2>4. Visêo: Vercel e Supabase</h2>
+<h2>4. Visão: Vercel e Supabase</h2>
 <h3>O que a Vercel faz</h3>
 <pre><code>git add .
-git commit -m &quot;nova versêo&quot;
+git commit -m &quot;nova versão&quot;
 git push</code>
 </pre><button data-copy-prev>Copiar bloco</button>
 <h3>Ligue o repositório na Vercel</h3>

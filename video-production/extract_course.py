@@ -10,7 +10,7 @@ LABEL={'pt':('Aula','Pratique agora','Resumo e próximo passo','Pause o vídeo p
 for d in ['docs','blocos','assets','scripts','verification','compositions']:(OUT/d).mkdir(exist_ok=True)
 existing=OUT/'blocos/manifest.json'
 if existing.exists() and any(b.get('id') for b in json.loads(existing.read_text())):
- raise SystemExit('Produçêo já enviada: preserve o manifesto e os roteiros usados nos vídeos.')
+ raise SystemExit('Produção já enviada: preserve o manifesto e os roteiros usados nos vídeos.')
 manifest=[]
 for lang in ['pt','es','en']:
  path=REPO/('' if lang=='pt' else lang)/'curso.html';doc=BeautifulSoup(path.read_text(),'html.parser');scenes=[];L=LABEL[lang]
@@ -41,7 +41,7 @@ for lang in ['pt','es','en']:
   scenes.append(dict(title=L[2],chapter=chapter,aula=aula,speech=clean(' '.join(rec+nexts)),labels=rec,kind='steps',takeaway=text(view.select_one('.na-win')),source=f'{path.relative_to(REPO)}#v-aula-{aula}/recap'))
  # Do not teach an absolute claim that ignores memory or project instructions.
  if lang=='pt':
-  corrections={'A IA começa cada conversa sem saber nada de você':'Nêo presuma que a IA conhece seu contexto','Numa conversa nova, ninguém do outro lado conhece sua escola nem sua equipe. O sistema lê só a caixa. O resto ele preenche pela média.':'Numa conversa nova, nêo presuma que a ferramenta já conhece sua escola ou sua equipe. Ela pode ter instruções e informações salvas, mas você precisa conferir o contexto disponível e fornecer o material necessário.','A IA começa cada conversa do zero: o que nêo recebe, preenche pela média.':'Nêo conte com um contexto que você nêo conferiu: forneça o material necessário para a tarefa.'}
+  corrections={'A IA começa cada conversa sem saber nada de você':'Não presuma que a IA conhece seu contexto','Numa conversa nova, ninguém do outro lado conhece sua escola nem sua equipe. O sistema lê só a caixa. O resto ele preenche pela média.':'Numa conversa nova, não presuma que a ferramenta já conhece sua escola ou sua equipe. Ela pode ter instruções e informações salvas, mas você precisa conferir o contexto disponível e fornecer o material necessário.','A IA começa cada conversa do zero: o que não recebe, preenche pela média.':'Não conte com um contexto que você não conferiu: forneça o material necessário para a tarefa.'}
   for s in scenes:
    for key in ['speech','title']:
     for a,b in corrections.items():s[key]=s[key].replace(a,b)

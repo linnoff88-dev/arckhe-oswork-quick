@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="pt-BR" class="dark">
 <head><meta charset="utf-8"><script>(function(){try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}'),d=document.documentElement;d.classList.toggle('dark',p.theme?p.theme!=='claro':true);if(p.theme)d.dataset.theme=p.theme;if(p.fontScale)d.style.setProperty('--fs-root',p.fontScale+'%');if(p.font)d.dataset.font=p.font;if(p.accent)d.dataset.accent=p.accent;if(p.lineWidth)d.style.setProperty('--measure',p.lineWidth+'ch');if(p.leading)d.style.setProperty('--leading',p.leading)}catch(e){document.documentElement.classList.add('dark')}})();</script>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ARCKHÉ-course" content="oswork-quick"><title>Vercel e Supabase: a visêo · OSWork Quick</title><meta name="description" content="Abra o terminal do Windows, crie a sua pasta de projetos, veja onde tudo fica, instale o Claude Code ou o Codex, guarde no GitHub com chave SSH e leve o projeto para uma VPS. Quem aprende a navegar no Windows navega na VPS do mesmo jeito."><meta property="og:title" content="OSWork Quick — comando por comando."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-oswork-quick/arckhe-/capa/capa.png">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ARCKHÉ-course" content="oswork-quick"><title>Vercel e Supabase: a visão · OSWork Quick</title><meta name="description" content="Abra o terminal do Windows, crie a sua pasta de projetos, veja onde tudo fica, instale o Claude Code ou o Codex, guarde no GitHub com chave SSH e leve o projeto para uma VPS. Quem aprende a navegar no Windows navega na VPS do mesmo jeito."><meta property="og:title" content="OSWork Quick — comando por comando."><meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-oswork-quick/arckhe-/capa/capa.png">
 <link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/curso/trilha4/modulo-4-1.html"><link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/curso/trilha4/modulo-4-1.html"><link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/en/curso/trilha4/modulo-4-1.html"><link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/es/curso/trilha4/modulo-4-1.html"><link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-oswork-quick/curso/trilha4/modulo-4-1.html">
-<script type="application/json" data-ARCKHÉ-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visêo: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visêo", "topics": 6, "href": "../../curso/trilha4/modulo-4-1.html"}]}]}</script>
+<script type="application/json" data-ARCKHÉ-manifest>{"course": "oswork-quick", "tracks": [{"n": "1", "title": "Seu computador", "modules": [{"id": "1-1", "title": "Terminal, pastas e agente no Windows", "topics": 7, "href": "../../curso/trilha1/modulo-1-1.html"}]}, {"n": "2", "title": "GitHub", "modules": [{"id": "2-1", "title": "Git, gh e chave SSH no GitHub", "topics": 6, "href": "../../curso/trilha2/modulo-2-1.html"}]}, {"n": "3", "title": "VPS", "modules": [{"id": "3-1", "title": "VPS: o mesmo, num servidor", "topics": 6, "href": "../../curso/trilha3/modulo-3-1.html"}]}, {"n": "4", "title": "Visão: Vercel e Supabase", "modules": [{"id": "4-1", "title": "Vercel e Supabase: a visão", "topics": 6, "href": "../../curso/trilha4/modulo-4-1.html"}]}]}</script>
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/site.css"><link rel="stylesheet" href="../../assets/learn.css">
 <style>:root{--track:#AA85B1}html:not(.dark){--track:#6C67BD}pre code{white-space:pre-wrap}.see{border-left:3px solid var(--track);padding:6px 0 6px 14px;margin:12px 0}.cmdbox{margin:14px 0}.hero>*{min-width:0}pre{overflow-wrap:anywhere}
 /* === ARCKHÉ Responsive === */
@@ -37,11 +37,11 @@
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para conteúdo</a>
-<nav class="topnav" aria-label="Navegaçêo principal">
+<nav class="topnav" aria-label="Navegação principal">
 <div class="wrap">
 <div class="nav-main"><a class="brand" href="../../index.html">OSWork Quick<span aria-hidden="true">_</span></a><span aria-hidden="true">/</span><a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a><span aria-hidden="true">-</span><a class="text-amber-700 dark:text-slate-300" href="https://linnoff88-dev.github.io/arckhe-ai/">PRO</a><span class="spacer"></span><button data-ARCKHÉ-journey-open>Minha jornada</button><button data-ARCKHÉ-appearance-toggle="#aparencia" aria-expanded="false">Aa · Aparência</button><button onclick="toggleTheme()" aria-label="Alternar tema claro e escuro">◐ Tema</button>
 </div>
-<div class="nav-tracks"><a href="../../curso/trilha1/index.html" >T1<span class="long"> · Seu computador</span></a><a href="../../curso/trilha2/index.html" >T2<span class="long"> · GitHub</span></a><a href="../../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../../curso/trilha4/index.html" aria-current="page">T4<span class="long"> · Visêo: Vercel e Supabase</span></a><a href="../../materiais/index.html">Cola de comandos</a>
+<div class="nav-tracks"><a href="../../curso/trilha1/index.html" >T1<span class="long"> · Seu computador</span></a><a href="../../curso/trilha2/index.html" >T2<span class="long"> · GitHub</span></a><a href="../../curso/trilha3/index.html" >T3<span class="long"> · VPS</span></a><a href="../../curso/trilha4/index.html" aria-current="page">T4<span class="long"> · Visão: Vercel e Supabase</span></a><a href="../../materiais/index.html">Cola de comandos</a>
 </div>
 <div class="language-nav" data-os-languages><a href="modulo-4-1.html" hreflang="pt-BR" lang="pt-BR" aria-current="page">Português</a><a href="../../en/curso/trilha4/modulo-4-1.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha4/modulo-4-1.html" hreflang="es" lang="es">Español</a>
 </div>
@@ -54,12 +54,12 @@
 </div>
 </nav>
 <main id="conteudo" class="wrap">
-<div class="breadcrumbs"><a href="../../index.html">Início</a> / <a href="index.html">Visêo: Vercel e Supabase</a> / Módulo 4.1</div>
+<div class="breadcrumbs"><a href="../../index.html">Início</a> / <a href="index.html">Visão: Vercel e Supabase</a> / Módulo 4.1</div>
 <article id="modulo-4-1" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4">
 <header class="hero">
 <div>
 <p class="kicker">MÓDULO 4.1 / 4 DE 4</p>
-<h1>Vercel e Supabase: a visêo</h1>
+<h1>Vercel e Supabase: a visão</h1>
 <p>Saber o que a Vercel e o Supabase fazem e como o seu repositório se liga a eles quando o projeto crescer.</p>
 <div class="meter" data-ARCKHÉ-meter="modulo:4-1" role="progressbar" aria-label="Progresso" aria-valuemin="0" aria-valuemax="100"><span class="ARCKHÉ-meter-pct" data-ARCKHÉ-meter-pct>0%</span><span class="ARCKHÉ-meter-count" data-ARCKHÉ-meter-frac>0 de 0</span>
 </div>
@@ -70,7 +70,7 @@
 <div class="stats">
 <div><strong>6</strong><span>passos</span>
 </div>
-<div><strong>~10 min</strong><span>mêo na massa</span>
+<div><strong>~10 min</strong><span>mão na massa</span>
 </div>
 <div><strong>4/4</strong><span>trilha</span>
 </div>
@@ -83,17 +83,17 @@
 <h2><span class="number">1</span>O que a Vercel faz</h2>
 <div class="cmdbox">
 <pre><code>git add .
-git commit -m &quot;nova versêo&quot;
+git commit -m &quot;nova versão&quot;
 git push</code>
 </pre><button data-copy-prev>Copiar bloco</button>
 </div>
-<p class="see" data-ARCKHÉ-block="m4-1-t1-see"><strong>Você vê:</strong> Depois de ligada, cada push gera uma publicaçêo nova na Vercel, com um endereço próprio.</p>
+<p class="see" data-ARCKHÉ-block="m4-1-t1-see"><strong>Você vê:</strong> Depois de ligada, cada push gera uma publicação nova na Vercel, com um endereço próprio.</p>
 <h3>O que é</h3>
 <p data-ARCKHÉ-block="m4-1-t1-p1">A Vercel publica sites e aplicativos direto do seu repositório do GitHub. É o passo seguinte ao Pages quando o projeto passa de uma página simples.</p>
 <h3>Por que aprender</h3>
 <p data-ARCKHÉ-block="m4-1-t1-p2">Ela roda código no servidor, aceita domínio próprio e mostra uma prévia de cada mudança antes de ir ao ar.</p>
 <h3>Conceitos-chave</h3>
-<p data-ARCKHÉ-block="m4-1-t1-p3">Hospedagem: onde o site fica no ar. Deploy: a publicaçêo de uma versêo. Prévia (preview): um endereço temporário para conferir a mudança.</p>
+<p data-ARCKHÉ-block="m4-1-t1-p3">Hospedagem: onde o site fica no ar. Deploy: a publicação de uma versão. Prévia (preview): um endereço temporário para conferir a mudança.</p>
 <aside class="tip">
 <h4>Deu erro?</h4>
 <p data-ARCKHÉ-block="m4-1-t1-fix">Na dúvida entre Pages e Vercel? Página simples, Pages. Formulário, login ou banco de dados, Vercel.</p>
@@ -113,12 +113,12 @@ git push</code>
 <h3>O que é</h3>
 <p data-ARCKHÉ-block="m4-1-t2-p1">Entre em vercel.com com a conta do GitHub, clique em Add New → Project e importe o repositório. A Vercel detecta o tipo de projeto e publica.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t2-p2">A ligaçêo é feita uma vez. Depois disso você nêo abre mais a Vercel para publicar.</p>
+<p data-ARCKHÉ-block="m4-1-t2-p2">A ligação é feita uma vez. Depois disso você não abre mais a Vercel para publicar.</p>
 <h3>Conceitos-chave</h3>
 <p data-ARCKHÉ-block="m4-1-t2-p3">Importar: dar à Vercel acesso de leitura ao repositório. Framework: o tipo de projeto (página simples, Next.js e outros), que a Vercel reconhece sozinha.</p>
 <aside class="tip">
 <h4>Deu erro?</h4>
-<p data-ARCKHÉ-block="m4-1-t2-fix">O repositório nêo aparece na lista? Dê acesso a ele em Adjust GitHub App Permissions, na própria tela de importaçêo.</p>
+<p data-ARCKHÉ-block="m4-1-t2-fix">O repositório não aparece na lista? Dê acesso a ele em Adjust GitHub App Permissions, na própria tela de importação.</p>
 </aside>
 <div class="actions"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false"><span class="ARCKHÉ-read-icon" aria-hidden="true">○</span><span class="ARCKHÉ-read-label" data-ARCKHÉ-read-label>Marcar como lido</span></button><button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false">? Tenho dúvida</button>
 </div>
@@ -133,12 +133,12 @@ git push</code>
 <h3>O que é</h3>
 <p data-ARCKHÉ-block="m4-1-t3-p1">Com o repositório ligado, você continua com a mesma rotina da parte 2: add, commit, push. A Vercel publica sozinha.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t3-p2">Você nêo aprende uma ferramenta nova para publicar: o Git continua sendo a porta.</p>
+<p data-ARCKHÉ-block="m4-1-t3-p2">Você não aprende uma ferramenta nova para publicar: o Git continua sendo a porta.</p>
 <h3>Conceitos-chave</h3>
-<p data-ARCKHÉ-block="m4-1-t3-p3">Publicaçêo automática: o serviço observa o repositório e publica quando chega versêo nova. Branch main: a que vai para o endereço oficial.</p>
+<p data-ARCKHÉ-block="m4-1-t3-p3">Publicação automática: o serviço observa o repositório e publica quando chega versão nova. Branch main: a que vai para o endereço oficial.</p>
 <aside class="tip">
 <h4>Deu erro?</h4>
-<p data-ARCKHÉ-block="m4-1-t3-fix">A publicaçêo falhou? Abra o deployment na Vercel e leia o log; cole o erro para o agente explicar.</p>
+<p data-ARCKHÉ-block="m4-1-t3-fix">A publicação falhou? Abra o deployment na Vercel e leia o log; cole o erro para o agente explicar.</p>
 </aside>
 <div class="actions"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false"><span class="ARCKHÉ-read-icon" aria-hidden="true">○</span><span class="ARCKHÉ-read-label" data-ARCKHÉ-read-label>Marcar como lido</span></button><button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false">? Tenho dúvida</button>
 </div>
@@ -158,7 +158,7 @@ git push</code>
 <p data-ARCKHÉ-block="m4-1-t4-p3">Domínio: o nome do site (seunegocio.com.br). DNS: a lista que diz para onde cada domínio aponta. nslookup: consulta para onde um domínio aponta agora.</p>
 <aside class="tip">
 <h4>Deu erro?</h4>
-<p data-ARCKHÉ-block="m4-1-t4-fix">Domínio nêo abre logo depois? A mudança de DNS pode levar algumas horas para valer em todo lugar.</p>
+<p data-ARCKHÉ-block="m4-1-t4-fix">Domínio não abre logo depois? A mudança de DNS pode levar algumas horas para valer em todo lugar.</p>
 </aside>
 <div class="actions"><button type="button" data-ARCKHÉ-read-toggle aria-pressed="false"><span class="ARCKHÉ-read-icon" aria-hidden="true">○</span><span class="ARCKHÉ-read-label" data-ARCKHÉ-read-label>Marcar como lido</span></button><button type="button" data-ARCKHÉ-doubt-toggle aria-pressed="false">? Tenho dúvida</button>
 </div>
@@ -169,13 +169,13 @@ git push</code>
 <pre><code>type .gitignore</code>
 </pre><button data-copy-prev>Copiar bloco</button>
 </div>
-<p class="see" data-ARCKHÉ-block="m4-1-t5-see"><strong>Você vê:</strong> O conteúdo do .gitignore do projeto (se nêo existir, o próximo passo cria).</p>
+<p class="see" data-ARCKHÉ-block="m4-1-t5-see"><strong>Você vê:</strong> O conteúdo do .gitignore do projeto (se não existir, o próximo passo cria).</p>
 <h3>O que é</h3>
 <p data-ARCKHÉ-block="m4-1-t5-p1">O Supabase dá ao seu projeto um banco de dados, login de usuários e armazenamento de arquivos, sem você instalar servidor.</p>
 <h3>Por que aprender</h3>
 <p data-ARCKHÉ-block="m4-1-t5-p2">É o que transforma uma página em sistema: guardar contatos, pedidos, cadastros.</p>
 <h3>Conceitos-chave</h3>
-<p data-ARCKHÉ-block="m4-1-t5-p3">Banco de dados: onde os registros ficam guardados. Login (autenticaçêo): saber quem é o usuário. Chave do projeto: a senha que o seu código usa para falar com o Supabase.</p>
+<p data-ARCKHÉ-block="m4-1-t5-p3">Banco de dados: onde os registros ficam guardados. Login (autenticação): saber quem é o usuário. Chave do projeto: a senha que o seu código usa para falar com o Supabase.</p>
 <aside class="tip">
 <h4>Deu erro?</h4>
 <p data-ARCKHÉ-block="m4-1-t5-fix">Antes de criar o projeto no Supabase, garanta o passo seguinte: chaves fora do repositório.</p>
@@ -194,14 +194,14 @@ type .gitignore</code>
 </div>
 <p class="see" data-ARCKHÉ-block="m4-1-t6-see"><strong>Você vê:</strong> .env aparece na lista do .gitignore. Depois peça ao agente: Crie um formulário de contato que salva no Supabase; leia as chaves do arquivo .env e nunca escreva as chaves no código.</p>
 <h3>O que é</h3>
-<p data-ARCKHÉ-block="m4-1-t6-p1">As chaves do Supabase vêo num arquivo .env, e o .gitignore impede que o Git envie esse arquivo para o GitHub.</p>
+<p data-ARCKHÉ-block="m4-1-t6-p1">As chaves do Supabase vão num arquivo .env, e o .gitignore impede que o Git envie esse arquivo para o GitHub.</p>
 <h3>Por que aprender</h3>
 <p data-ARCKHÉ-block="m4-1-t6-p2">Chave publicada é chave vazada: qualquer pessoa pode usar o seu banco. Em repositório público isso acontece em minutos.</p>
 <h3>Conceitos-chave</h3>
-<p data-ARCKHÉ-block="m4-1-t6-p3">.env: arquivo com as chaves e senhas do projeto. .gitignore: lista do que o Git nêo envia. Variável de ambiente: o jeito de passar a chave ao programa sem escrevê-la no código.</p>
+<p data-ARCKHÉ-block="m4-1-t6-p3">.env: arquivo com as chaves e senhas do projeto. .gitignore: lista do que o Git não envia. Variável de ambiente: o jeito de passar a chave ao programa sem escrevê-la no código.</p>
 <aside class="tip">
 <h4>Deu erro?</h4>
-<p data-ARCKHÉ-block="m4-1-t6-fix">Já enviou uma chave para o GitHub? Troque a chave no painel do Supabase na hora; apagar o arquivo nêo basta, ela fica no histórico.</p>
+<p data-ARCKHÉ-block="m4-1-t6-fix">Já enviou uma chave para o GitHub? Troque a chave no painel do Supabase na hora; apagar o arquivo não basta, ela fica no histórico.</p>
 </aside>
 <figure class="module-figure"><svg class="w-full h-auto" viewBox="0 0 490 134" role="img" aria-label="Vai para o GitHub · Fica só aqui"><rect x="12.0" y="14" width="235.0" height="58" rx="9" fill="#152234" stroke="#AA85B1"/><text x="24.0" y="40" fill="#f1f5f9" font-size="14" font-family="sans-serif">Vai para o GitHub</text><text x="24.0" y="59" fill="#94a3b8" font-size="11" font-family="sans-serif">index.html, AGENTS.md</text><rect x="255.0" y="14" width="235.0" height="58" rx="9" fill="#152234" stroke="#697B93"/><text x="267.0" y="40" fill="#f1f5f9" font-size="14" font-family="sans-serif">Fica só aqui</text><text x="267.0" y="59" fill="#94a3b8" font-size="11" font-family="sans-serif">.env com as chaves</text><path d="M251.0 72v14" stroke="#475569" stroke-width="2"/><rect x="12.0" y="86" width="478.0" height="40" rx="9" fill="#152234" stroke="#475569"/><text x="24.0" y="111.0" fill="#f1f5f9" font-size="14" font-family="sans-serif">.gitignore separa os dois</text></svg><figcaption class="help-note">O .gitignore é a fronteira: o que vai para o GitHub e o que nunca sai do seu computador.</figcaption>
 </figure>
@@ -230,7 +230,7 @@ type .gitignore</code>
 <section class="lab" id="laboratorio">
 <p class="kicker">MêO NA MASSA / ~10 MIN</p>
 <h2>Seu mapa do próximo passo</h2>
-<p>Marque cada item quando ele funcionar de verdade na sua máquina, nêo quando terminar de ler.</p>
+<p>Marque cada item quando ele funcionar de verdade na sua máquina, não quando terminar de ler.</p>
 <ol class="checklist">
 <li><label><input type="checkbox" data-task="4-1-1"><span>Sei explicar a diferença entre GitHub Pages e Vercel.</span></label>
 </li>
@@ -247,7 +247,7 @@ type .gitignore</code>
 </ol>
 <h3>Cola da parte 4</h3>
 <pre><code>git add .
-git commit -m &quot;nova versêo&quot;
+git commit -m &quot;nova versão&quot;
 git push
 gh repo view --web
 git push
@@ -264,7 +264,7 @@ type .gitignore</code>
 <p>Você quer um formulário que guarda os contatos recebidos. GitHub Pages resolve sozinho?</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Nêo. Pages só mostra páginas. Guardar dados precisa de um banco, como o Supabase, e normalmente de uma hospedagem como a Vercel.</p>
+<p>Não. Pages só mostra páginas. Guardar dados precisa de um banco, como o Supabase, e normalmente de uma hospedagem como a Vercel.</p>
 </details>
 </section>
 <div class="actions"><a class="button" href="../../curso/trilha3/modulo-3-1.html">← Anterior</a><a class="button" href="index.html">Voltar à trilha</a><a class="button primary" href="../../materiais/index.html">Abrir a cola de comandos →</a>
